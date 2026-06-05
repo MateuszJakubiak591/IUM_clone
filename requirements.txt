@@ -1,0 +1,9 @@
+pandas
+nltk
+scikit-learn
+transformers
+torch
+fastapi
+uvicorn
+joblib
+requests

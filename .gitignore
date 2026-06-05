@@ -1,0 +1,9 @@
+.vscode
+.venv
+ium
+listings_clean.csv
+listings.csv
+merged_dataset.csv
+reviews_clean.csv
+reviews.csv
+wyjasnienia.txt
